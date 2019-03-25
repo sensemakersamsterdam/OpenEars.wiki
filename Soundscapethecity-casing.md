@@ -24,13 +24,14 @@ The unit has to be designed te operate in the open air in all weather conditions
 The use of a fan is very efficient but requires an open airflow to the outside.
 (The noise of the fan might be a problem for the microphone be may be cancelled thru the AI program ?)
 
-Passive cooling through a heatsink looks the way to go. 
+Passive cooling through a heatsink looks the way to go for now. 
 We could start with a heat coupling between the soc and the aluminium housing.
+However we don't know yet what this means when the unit is mounted in the full summer son!
 
 There is a lot of information on the internet about cooling:
 1. Cooling a RPi with a fan https://www.youtube.com/watch?v=5Ud-grj4Zl0
 2. Different types of heatsinks https://myheatsinks.com/
-3. Heatsink mounting
+3. Heatsink step by step guide  https://www.digikey.nl/en/articles/techzone/2019/jan/heat-sinks-a-step-by-step-guide
 
 
 
