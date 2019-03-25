@@ -22,7 +22,7 @@ Some shielding between antenna, battery and cpu is needed to protect against int
 The cooling of the RPi soc will be an important part of the enclosure design.
 The unit has to be designed te operate in the open air in all weather conditions.
 The use of a fan is very efficient but requires an open airflow to the outside.
-(The noise of the fan might be a problem for the microphone be may be cancelled thru the AI program ?)
+(The noise of the fan might be a problem for the microphone but may be cancelled thru the AI program ?)
 
 Passive cooling through a heatsink looks the way to go for now. 
 We could start with a heat coupling between the soc and the aluminium housing.
