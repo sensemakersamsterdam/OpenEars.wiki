@@ -9,3 +9,5 @@ A nice video of a similar project in New York City can be found at: https://vime
 
 A recent comprehensive article on that project at https://cacm.acm.org/magazines/2019/2/234354-sonyc/fulltext
 
+A description of how sound classification works to be found [here](https://www.iotforall.com/tensorflow-sound-classification-machine-learning-applications/).
+
