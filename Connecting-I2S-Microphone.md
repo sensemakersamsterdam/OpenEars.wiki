@@ -1,5 +1,5 @@
 ## I2S Microphone on Raspberry
-**NOTE: **Initial set-up on RasPi ZeroW.  May be different on other models.
+**Warning: ** Initial set-up on RasPi ZeroW.  May be different on other models.
 
 Steps:
 * Use ssh terminal for the changes.
