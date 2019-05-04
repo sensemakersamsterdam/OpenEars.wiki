@@ -1,3 +1,4 @@
+# UNDER CONSTRUCTION
 ## I2S Microphone on Raspberry
 **Warning:** Some steps are model dependent. This is marked in the steps below. And I tried on a Pi ZeroW. So if someone has tried the B+ with good result, please change this warning.
 
