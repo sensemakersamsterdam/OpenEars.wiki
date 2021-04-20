@@ -1,4 +1,4 @@
-<b> vooraf</b>
+<b>Development</b>
 1. Afdichten microfoon (zodat er geen water in kastje loopt) + plopkap (Michiel)
 2. Koelen van de Pi => checken of dit aluminium blokje werkt + scriptje draaien om T te controleren. (done, script op Github)
 3. Wifi 1)  gebruik wifi antenne ipv wifi van de pi (done)
