@@ -7,6 +7,6 @@
 6. Nieuwe versie ML model => Jan-Kees & Hugo. (Rob)
 
 <b>Marineterrein</b>
-6. Uitzoeken wifi marineterrein. Géén wifi met disclaimers of bumperpagina maar rechtstreeks toegang, zodat we direct contact kunnen maken. Wifi instellen in wpa_supplicant.conf file.
 
-7. Checken snoer van de spanning. Mag niet langer worden, anders weerstand icm spanningsverlies.
+1. Uitzoeken wifi marineterrein. Géén wifi met disclaimers of bumperpagina maar rechtstreeks toegang, zodat we direct contact kunnen maken. Wifi instellen in wpa_supplicant.conf file.
+2. Checken snoer van de spanning. Mag niet langer worden, anders weerstand icm spanningsverlies.
