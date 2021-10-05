@@ -1,14 +1,28 @@
 ## Korte instructie voor beheer
 
-### Fysiek beheer
-De sensor hangt op het Marineterrein op het dak boven de portiersloge. 
+### Waar op te hangen ###
+Nodig zijn:
+- 230v voor de Pi
+- WiFi of Ethernetkabel. We gebruiken dit zodat we ook updates aan het model kunnen doorvoeren op afstand. Eventueel scriptje op een (andere) Pi zetten om wifi signaal te testen.
+
+Andere aandachtspunten locatiekeuze:
+- vandalisme / baldadigheid. Sensor moet niet makkelijk bereikbaar zijn.
+- Maar voor fysieke beheertaken moeten we er wel bij kunnen. 
+-> denk aan balkons, op een dak, aan een paal
+
+- niet in de buurt van airco's / HVAC => (brom-)geluid verstoort de Pi.
+- niet in de buurt van lampen of andere (metalen) voorwerpen die WiFi signaal kunnen verstoren.
+- niet op een stille plek (geen resultaat)
+
+### Sensor OE001 
+De 1e sensor OE001 hangt op het Marineterrein op het dak boven de portiersloge. 
 Via Tom v Arman is beheer te benaderen als we het dak op moeten. 
 De RPI staat in 'LCD-modus' en een 3.5 inch LCD scherm kan ingeplugd worden (Velleman VMP 400), HDMI werkt NIET. 
 (Wil je dit veranderen zoek dan de instructie onder home/pi/LCD-show/instructie).
-Neem mee: inbus 6 voor openen bekisting, kruiskopschroevedraaier, water
+Neem mee: inbus 6 voor openen bekisting, kruiskopschroevedraaier.
 
-### Online beheer
-Toegang tot de Pi gaat via OpenVPN (zie elders).
+### Toegant tot de Pi
+Toegang tot de Pi gaat via OpenVPN. Daarna kan via SSH ingelogd worden op de Pi. Wachtwoorden bekend bij projectleden. (Michiel)
 
 ### FAQ beheer ###
 Weer:
