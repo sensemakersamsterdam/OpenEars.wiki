@@ -25,13 +25,12 @@ Neem mee: inbus 6 voor openen bekisting, kruiskopschroevedraaier.
 Toegang tot de Pi gaat via OpenVPN. Daarna kan via SSH ingelogd worden op de Pi. Wachtwoorden bekend bij projectleden. (Michiel)
 
 ### FAQ beheer ###
-Weer:
-- De CPU-temperatuur van de Pi wordt via MQTT doorgegeven naar IoT Platform. For more information on min/max temps see [this link](https://www.raspberrypi.org/documentation/faqs/#pi-performance-temps) 
-- Neerslag. De behuizing van de Pi is waterdicht (getest met tuinslang ;-)) en stevig afgetapet. 
+- Temperatuur. De CPU-temperatuur van de Pi wordt via MQTT doorgegeven naar IoT Platform. De maximaal gemeten temperatuur is 82C (begin september 2021). Bij 85C kan de Pi problemen geven. 
 
 Fysiek:
 - SD-card end of life. Deze kaartjes zijn gemaakt voor 5 jaar, maar kan al veel eerder kapot gaan. 
-- Stroomuitval. De Raspberry komt vanzelf weer online. Wel moet script capture_mqtt.py opnieuw gestart worden. 
+- Stroomuitval. De Raspberry komt vanzelf weer online. Wel moet script capture_mqtt.py opnieuw gestart worden.
+- OpenVPN. De Raspberry heeft een OpenVPN verbinding. Op dit moment nog via matanga (Gijs) maar dat wordt overgezet naar een OpenVPN via SurfSara.  
 
 
 
