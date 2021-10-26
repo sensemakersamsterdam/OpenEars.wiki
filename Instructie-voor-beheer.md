@@ -1,6 +1,6 @@
 ## Korte instructie voor beheer
 
-###Welke devices zijn er?###
+### Welke devices zijn er? ###
 Er zijn vijf devices. Vier van Sensemakers en er is 1 in privé eigendom.
 Alle devices hebben een device_id gekregen die in het script capture_mqtt.py wordt opgegeven. Dit is een locale variabele. Deze wordt ook gebruikt in Grafana en in de pythoncode om de data uit InfluxDB op te halen. 
 De volgende codes zijn in gebruik:
