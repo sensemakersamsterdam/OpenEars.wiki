@@ -5,11 +5,11 @@ Er zijn vijf devices. Vier van Sensemakers en er is 1 in privé eigendom.
 Alle devices hebben een device_id gekregen die in het script capture_mqtt.py wordt opgegeven. Dit is een locale variabele. Deze wordt ook gebruikt in Grafana en in de pythoncode om de data uit InfluxDB op te halen. 
 De volgende codes zijn in gebruik:
 
-OE001 - SoundSeensor op het Marineterrein
-OE002 - privé eigendom
-OE003 - SoundSensor bij Rob
-OE004 - SoundSensor bij Rob
-OE005 - locatie Schoolstraat, Amsterdam
+1. OE001 - SoundSeensor op het Marineterrein
+1. OE002 - privé eigendom
+1. OE003 - SoundSensor bij Rob
+1. OE004 - SoundSensor bij Rob
+1. OE005 - locatie Schoolstraat, Amsterdam
 
 ### Waar op te hangen ###
 Nodig zijn:
