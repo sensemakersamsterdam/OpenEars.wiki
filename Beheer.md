@@ -1,5 +1,3 @@
-## Korte instructie voor beheer
-
 ### Welke devices zijn er? ###
 Er zijn vijf devices. Vier van Sensemakers en er is 1 in privé eigendom.
 Alle devices hebben een device_id gekregen die in het script capture_mqtt.py wordt opgegeven. Dit is een locale variabele. Deze wordt ook gebruikt in Grafana en in de pythoncode om de data uit InfluxDB op te halen. 
@@ -32,7 +30,7 @@ De RPI staat in 'LCD-modus' en een 3.5 inch LCD scherm kan ingeplugd worden (Vel
 (Wil je dit veranderen zoek dan de instructie onder home/pi/LCD-show/instructie).
 Neem mee: inbus 6 voor openen bekisting, kruiskopschroevedraaier.
 
-### Toegant tot de Pi
+### Toegang tot de Pi
 Toegang tot de Pi gaat via OpenVPN. Daarna kan via SSH ingelogd worden op de Pi. Wachtwoorden bekend bij projectleden. (Michiel)
 
 ### FAQ beheer ###
