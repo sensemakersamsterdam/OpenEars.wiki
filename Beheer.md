@@ -23,6 +23,8 @@ Andere overwegingen locatiekeuze:
 - niet in de buurt van lampen of andere (metalen) voorwerpen die WiFi signaal kunnen verstoren.
 - niet op een stille plek (geen resultaat)
 
+Het handigst is de plopkap vast te tapen, anders kan deze weg waaien.
+
 ### Sensor OE001 
 De 1e sensor OE001 hangt op het Marineterrein op het dak boven de portiersloge. 
 Via Tom v Arman is beheer te benaderen als we het dak op moeten. 
